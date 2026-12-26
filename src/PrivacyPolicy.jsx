@@ -246,7 +246,7 @@ export default function PrivacyPolicy() {
         practices, you can contact us at:
       </Typography>
       <Typography paragraph>
-        Email: privacy@pawpicker.app
+        Email: privacy@utkuulu.com
         <br />
         If you are located in a region with specific privacy regulations (such as the
         EU, UK, or certain U.S. states), you may also have the right to contact your
